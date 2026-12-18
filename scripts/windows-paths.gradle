@@ -1,0 +1,13 @@
+allprojects {
+  if (System.getProperty("os.name").startsWith("Windows")) {
+    ['com.android.library', 'com.android.application'].each { pluginId ->
+      pluginManager.withPlugin(pluginId) {
+        androidComponents.finalizeDsl { dsl ->
+          // Allow room for the hashed prefix plus long generated shadow-node names.
+          def limit = pluginId == 'com.android.application' ? 270 : 240
+          dsl.defaultConfig.externalNativeBuild.cmake.arguments.add("-DCMAKE_OBJECT_PATH_MAX=" + limit)
+        }
+      }
+    }
+  }
+}
