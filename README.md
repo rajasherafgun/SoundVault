@@ -7,7 +7,13 @@ Sound Vault is an Android playlist downloader built with Expo, React Native and 
 - Continue with the screen locked and stop from the notification or app.
 - Restart a playlist to download missing tracks.
 
-Use only media you have permission to download. Source availability and supported formats depend on yt-dlp. The app checks for nightly yt-dlp updates when starting a download.
+Use only media you have permission to download. Source availability and supported formats depend on yt-dlp. The original test build checks for nightly yt-dlp updates when starting a download. The F-Droid configuration uses only its bundled engine.
+
+## F-Droid and licensing
+
+See the [unsigned build instructions and submission checklist](fdroid/README.md). This project has not yet been accepted into F-Droid.
+
+The combined Android application is distributed under [GPLv3](COPYING). The [Expo MIT notice](LICENSE) is preserved. See [distribution and source notices](DISTRIBUTION.md) for third-party components.
 
 ## Run on Android
 

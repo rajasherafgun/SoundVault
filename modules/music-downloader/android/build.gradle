@@ -8,6 +8,8 @@ version = '1.0.0'
 
 android {
     namespace "expo.modules.musicdownloader"
+    def engine = project.findProperty("soundVaultFdroid") == "true" ? "bundled" : "nightly"
+    sourceSets.main.java.srcDir("src/${engine}/java")
 
     defaultConfig {
         versionCode 1

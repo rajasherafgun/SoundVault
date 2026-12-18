@@ -55,13 +55,7 @@ internal class Download(private val context: Context, val url: String, val quali
             processId = id, redirectErrorStream = false, callback = null).out.trim()
         log("yt-dlp version: $version")
         if (stopped) return
-        phase = "Checking for updates…"
-        try {
-            val result = YoutubeDL.updateYoutubeDL(context, YoutubeDL.UpdateChannel.NIGHTLY)
-            log("Update result: $result")
-        } catch (_: Exception) {
-            log("[WARN] Update unavailable. Using the installed engine.")
-        }
+        prepareEngine(context)
         if (stopped) return
         val saved = download(this, url, quality)
         log("Saved $saved new MP3(s) to Music/SoundVault")

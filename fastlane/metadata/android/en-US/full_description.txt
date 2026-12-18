@@ -1,0 +1,9 @@
+Paste a supported playlist link, choose a bitrate and save each finished MP3 to a playlist folder under Music/SoundVault.
+
+• Choose 128, 192 or 320 kbps output.
+• See how many tracks are saved and how many are pending.
+• Continue downloading with the screen locked.
+• Stop from the app or notification without losing completed tracks.
+• Restart the playlist to check for existing files and download missing tracks.
+
+Allow notifications to use the notification controls. Site support depends on the version of yt-dlp bundled with this release. Use only material you have permission to download.
